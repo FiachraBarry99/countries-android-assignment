@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Ireland",
+    "continent": "Europe",
+    "flag": "flag_ie",
+    "largeImage": "large_image_ire",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Ireland",
+    "population": 5000000,
+    "capital": "Dublin",
+    "description": "Ireland is an island in the North Atlantic Ocean, in Northwestern Europe. Geopolitically, the island is divided between the Republic of Ireland (officially named Ireland – a sovereign state covering five-sixths of the island) and Northern Ireland (part of the United Kingdom – covering the remaining sixth). It is separated from Great Britain to its east by the North Channel, the Irish Sea, and St George's Channel. Ireland is the second-largest island of the British Isles, the third-largest in Europe, and the twentieth-largest in the world. As of 2022, the population of the entire island is just over 7 million, with 5.1 million in the Republic of Ireland and 1.9 million in Northern Ireland, ranking it the second-most populous island in Europe after Great Britain."
+  },
+  {
+    "name": "Brazil",
+    "continent": "South America",
+    "flag": "flag_br",
+    "largeImage": "large_image_br",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Brazil",
+    "population": 210000000,
+    "capital": "Brasilia",
+    "description": "Brazil occupies a large area along the eastern coast of South America and includes much of the continent's interior, sharing land borders with Uruguay to the south; Argentina and Paraguay to the southwest; Bolivia and Peru to the west; Colombia to the northwest; and Venezuela, Guyana, Suriname and France (French overseas region of French Guiana) to the north. It shares a border with every South American country except Ecuador and Chile."
+  },
+  {
+    "name": "Japan",
+    "continent": "Asia",
+    "flag": "flag_jp",
+    "largeImage": "large_image_jp",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Japan",
+    "population": 125800000,
+    "capital": "Tokyo",
+    "description": "Japan is an island country in East Asia, located in the northwest Pacific Ocean. It is known for its mix of traditional culture, such as temples and tea ceremonies, and modern achievements in technology, architecture, and pop culture including anime and manga."
+  },
+  {
+    "name": "Canada",
+    "continent": "North America",
+    "flag": "flag_ca",
+    "largeImage": "large_image_ca",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Canada",
+    "population": 38000000,
+    "capital": "Ottawa",
+    "description": "Canada is the second-largest country in the world by area, known for its natural landscapes, multicultural cities, and friendly people. It spans six time zones and is famous for its wilderness, lakes, and maple syrup."
+  },
+  {
+    "name": "Australia",
+    "continent": "Oceania",
+    "flag": "flag_au",
+    "largeImage": "large_image_au",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Australia",
+    "population": 26000000,
+    "capital": "Canberra",
+    "description": "Australia is a country and continent surrounded by the Indian and Pacific oceans. It is known for its Sydney Opera House, Great Barrier Reef, unique wildlife such as kangaroos and koalas, and vast deserts in the interior."
+  },
+  {
+    "name": "Egypt",
+    "continent": "Africa",
+    "flag": "flag_eg",
+    "largeImage": "large_image_eg",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Egypt",
+    "population": 105000000,
+    "capital": "Cairo",
+    "description": "Egypt is a country in North Africa, famous for its ancient civilization, pyramids, the Nile River, and historic temples. It has a rich cultural history spanning thousands of years."
+  },
+  {
+    "name": "Germany",
+    "continent": "Europe",
+    "flag": "flag_de",
+    "largeImage": "large_image_de",
+    "wikiUrl": "https://en.wikipedia.org/wiki/Germany",
+    "population": 83000000,
+    "capital": "Berlin",
+    "description": "Germany is a country in Central Europe known for its rich history, contributions to science, technology, and philosophy, and cultural landmarks including castles, cathedrals, and the Berlin Wall."
+  }
+]

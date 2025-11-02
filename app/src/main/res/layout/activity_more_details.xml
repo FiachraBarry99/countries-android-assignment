@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:padding="12dp"
+    android:layout_margin="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:divider="@android:color/transparent"
+        android:dividerPadding="8dp"
+        android:orientation="vertical"
+        android:showDividers="middle">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="12dp">
+
+                <ImageView
+                    android:id="@+id/flagImageView"
+                    android:layout_width="100dp"
+                    android:layout_height="60dp"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="Country Flag"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/flag_ie"
+                    />
+
+                <TableLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="1">
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="4dp"
+                            android:text="Name:"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/countryName"
+                            android:padding="4dp"
+                            android:text="Ireland" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="4dp"
+                            android:text="Capital:"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/countryCapital"
+                            android:padding="4dp"
+                            android:text="Dublin" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="4dp"
+                            android:text="Continent:"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/countryContinent"
+                            android:padding="4dp"
+                            android:text="Europe" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="4dp"
+                            android:text="Population:"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/countryPopulation"
+                            android:padding="4dp"
+                            android:text="5,000,000" />
+                    </TableRow>
+
+                </TableLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:padding="16dp"
+                android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed varius facilisis nunc. Curabitur tincidunt eros ut lorem dictum, vitae rhoncus justo tempor. Nunc quis varius metus. Quisque ut ante sed mauris elementum ultrices. Integer justo justo, imperdiet ut fringilla ut, viverra vel lorem. Morbi elementum risus quis ex aliquet porttitor. Morbi facilisis interdum justo ut maximus. Duis nec ligula vehicula, finibus ex vitae, lobortis felis. Proin fringilla purus nec odio auctor ornare. Integer ultricies nulla nec est tempor aliquam et at lacus. Cras eu ante lorem. Proin blandit porta diam, ac viverra elit eleifend id. Etiam fermentum aliquam mollis. Morbi ac ullamcorper enim. Etiam accumsan tincidunt luctus.
+
+Sed ornare nisl et diam vulputate lacinia. Aenean quis tellus augue. Interdum et malesuada fames ac ante ipsum primis in faucibus."
+                android:textColor="?android:textColorPrimary"
+                android:textSize="16sp" />
+        </androidx.cardview.widget.CardView>
+
+
+        <com.example.assignment1.CustomButton
+            android:id="@+id/button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="View Web Info" />
+
+    </LinearLayout>
+</ScrollView>
